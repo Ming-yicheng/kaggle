@@ -1,0 +1,137 @@
+{
+  "selection_metric": "validation_f1",
+  "selected_model": "deberta",
+  "models": {
+    "logistic_regression": {
+      "threshold": 0.36697392799582645,
+      "best_C": 1.0,
+      "cv_results": [
+        {
+          "C": 0.5,
+          "mean_f1": 0.7465417342560184,
+          "std_f1": 0.00952640549389451
+        },
+        {
+          "C": 1.0,
+          "mean_f1": 0.7546567482630636,
+          "std_f1": 0.00535763885079623
+        },
+        {
+          "C": 2.0,
+          "mean_f1": 0.7530922297229873,
+          "std_f1": 0.007445727429406538
+        }
+      ],
+      "validation": {
+        "f1": 0.7473118279569892,
+        "precision": 0.7043918918918919,
+        "recall": 0.7958015267175572,
+        "accuracy": 0.7686628383921247,
+        "roc_auc": 0.8506329287714867,
+        "average_precision": 0.8484892607168194
+      },
+      "fit_seconds": 8.682342493000306,
+      "score_type": "probability",
+      "holdout": {
+        "f1": 0.7482014388489209,
+        "precision": 0.7065217391304348,
+        "recall": 0.7951070336391437,
+        "accuracy": 0.7698882314266929,
+        "roc_auc": 0.8623553396893926,
+        "average_precision": 0.8582222498320556,
+        "f1_ci95": [
+          0.7125866315367433,
+          0.7795080553018836
+        ]
+      }
+    },
+    "linear_svm": {
+      "threshold": -0.041820192130325506,
+      "best_C": 0.5,
+      "cv_results": [
+        {
+          "C": 0.5,
+          "mean_f1": 0.7516241324730776,
+          "std_f1": 0.006374617237642946
+        },
+        {
+          "C": 1.0,
+          "mean_f1": 0.7440596481703147,
+          "std_f1": 0.0036319885404488004
+        },
+        {
+          "C": 2.0,
+          "mean_f1": 0.7304355698021417,
+          "std_f1": 0.003864558387278749
+        }
+      ],
+      "validation": {
+        "f1": 0.7383084577114428,
+        "precision": 0.7713097713097713,
+        "recall": 0.7080152671755725,
+        "accuracy": 0.7842493847415914,
+        "roc_auc": 0.8424144653742655,
+        "average_precision": 0.838427289307614
+      },
+      "fit_seconds": 6.228353846000118,
+      "score_type": "margin",
+      "holdout": {
+        "f1": 0.7431693989071039,
+        "precision": 0.759170653907496,
+        "recall": 0.72782874617737,
+        "accuracy": 0.7836949375410914,
+        "roc_auc": 0.8496255850784278,
+        "average_precision": 0.8423760358621291,
+        "f1_ci95": [
+          0.7043196272489202,
+          0.7758893264714041
+        ]
+      }
+    },
+    "deberta": {
+      "threshold": 0.4675140678882599,
+      "validation": {
+        "f1": 0.7879924953095685,
+        "precision": 0.7749077490774908,
+        "recall": 0.8015267175572519,
+        "accuracy": 0.8146021328958163,
+        "roc_auc": 0.8839461255423143,
+        "average_precision": 0.8828426580773602
+      },
+      "fit_seconds": 121.25116686299998,
+      "score_type": "probability",
+      "training": {
+        "device": "cuda",
+        "gpu": "NVIDIA GeForce RTX 5060 Ti",
+        "amp_bfloat16": true,
+        "best_epoch": 2,
+        "parameters": 141896450,
+        "peak_memory_mb": 2866.49609375,
+        "model_name": "microsoft/deberta-v3-small",
+        "revision": "a36c739020e01763fe789b4b85e2df55d6180012",
+        "effective_batch_size": 32
+      },
+      "holdout": {
+        "f1": 0.7943578322197475,
+        "precision": 0.772005772005772,
+        "recall": 0.8180428134556575,
+        "accuracy": 0.8178829717291256,
+        "roc_auc": 0.8839640011428208,
+        "average_precision": 0.8801330907580016,
+        "f1_ci95": [
+          0.7649605655451329,
+          0.8251284867513893
+        ]
+      }
+    }
+  },
+  "dummy_holdout": {
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "accuracy": 0.5700197238658777,
+    "roc_auc": 0.5,
+    "average_precision": 0.42998027613412226
+  },
+  "protocol": "分组训练/验证/留出；训练内CV选C；验证选轮数、阈值及模型；留出仅评估一次。"
+}

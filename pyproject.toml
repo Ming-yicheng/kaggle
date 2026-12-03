@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=78"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disaster-tweets-lab"
+version = "1.0.0"
+description = "可复现的灾难推文分类与无监督主题分析"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.1,<3", "pandas>=2.2,<4", "scipy>=1.14,<2",
+  "scikit-learn>=1.6,<2", "matplotlib>=3.9,<4", "seaborn>=0.13,<1",
+  "plotly>=6,<8", "joblib>=1.4,<2", "pyyaml>=6,<7",
+  "requests>=2.32,<3", "tqdm>=4.67,<5", "torch>=2.7,<3",
+  "transformers>=4.51,<5", "sentencepiece>=0.2,<1", "protobuf>=5,<8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.11", "nbformat>=5", "jupyterlab>=4"]
+
+[project.scripts]
+disaster-tweets = "disaster_tweets.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

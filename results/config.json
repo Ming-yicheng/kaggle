@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "gpu_model": "deberta",
+  "data_dir": "data/raw",
+  "output_dir": "artifacts",
+  "report_dir": "reports",
+  "split": {
+    "outer_folds": 5,
+    "inner_folds": 5
+  },
+  "baseline": {
+    "cv_folds": 3,
+    "c_values": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "word_features": 30000,
+    "char_features": 40000
+  },
+  "neural": {
+    "device": "cuda",
+    "max_vocab": 30000,
+    "max_length": 64,
+    "embedding_dim": 128,
+    "filters": 128,
+    "kernels": [
+      3,
+      5,
+      7
+    ],
+    "dropout": 0.5,
+    "batch_size": 128,
+    "epochs": 20,
+    "patience": 4,
+    "learning_rate": 0.002,
+    "weight_decay": 0.01,
+    "amp": true
+  },
+  "topics": {
+    "n_topics": 8,
+    "max_features": 12000,
+    "top_words": 12
+  },
+  "transformer": {
+    "model_name": "microsoft/deberta-v3-small",
+    "revision": "a36c739020e01763fe789b4b85e2df55d6180012",
+    "device": "cuda",
+    "max_length": 128,
+    "batch_size": 16,
+    "gradient_accumulation": 2,
+    "epochs": 4,
+    "patience": 2,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "amp": true
+  }
+}

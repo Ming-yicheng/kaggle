@@ -1,0 +1,17 @@
+{
+  "unit_tests": 14,
+  "model_roundtrip_test_predictions": {
+    "logistic_regression": 3263,
+    "linear_svm": 3263,
+    "deberta": 3263
+  },
+  "notebook_executed_code_cells": 6,
+  "notebook_errors": 0,
+  "report_visual_review": [
+    "desktop_1440",
+    "mobile_414",
+    "model_comparison",
+    "nmf_topics"
+  ],
+  "submission_uploaded": false
+}

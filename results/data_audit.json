@@ -1,0 +1,37 @@
+{
+  "train_rows": 7613,
+  "test_rows": 3263,
+  "positive_rate": 0.4296597924602653,
+  "exact_duplicate_extra_rows": 110,
+  "normalized_duplicate_extra_rows": 688,
+  "conflicting_text_groups": 71,
+  "train_test_overlapping_text_groups": 284,
+  "missing_rate": {
+    "train": {
+      "keyword": 0.008012610009194798,
+      "location": 0.33272034677525286
+    },
+    "test": {
+      "keyword": 0.00796812749003984,
+      "location": 0.3386454183266932
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 4873,
+      "positive_rate": 0.4295095423763595,
+      "groups": 4426
+    },
+    "validation": {
+      "rows": 1219,
+      "positive_rate": 0.4298605414273995,
+      "groups": 1113
+    },
+    "holdout": {
+      "rows": 1521,
+      "positive_rate": 0.42998027613412226,
+      "groups": 1386
+    }
+  },
+  "group_overlap_between_splits": 0
+}

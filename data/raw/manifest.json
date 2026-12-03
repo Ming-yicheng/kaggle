@@ -1,0 +1,22 @@
+{
+  "competition": "https://www.kaggle.com/competitions/nlp-getting-started",
+  "downloaded_at_utc": "2026-12-03T04:06:36.333392+00:00",
+  "note": "公开镜像用于复现实验，哈希保障本地一致性，不代表官方认证。遵循原竞赛规则。",
+  "files": {
+    "train.csv": {
+      "source": "https://raw.githubusercontent.com/ucbrise/kaggle-nlp-disasters/9308e052802324fefe986fb3fcf475f85458dca3/data/train.csv",
+      "sha256": "61111c6dc31eaffa34d1e1fa62e2395325c9bc3b38bba1941a5f1ed9b3fa60df",
+      "bytes": 987712
+    },
+    "test.csv": {
+      "source": "https://raw.githubusercontent.com/ucbrise/kaggle-nlp-disasters/9308e052802324fefe986fb3fcf475f85458dca3/data/test.csv",
+      "sha256": "33375dc852696331c5ad30d078ea4d20e357b74052be6225fecc2a2b0f468bd2",
+      "bytes": 420783
+    },
+    "sample_submission.csv": {
+      "source": "https://raw.githubusercontent.com/ucbrise/kaggle-nlp-disasters/9308e052802324fefe986fb3fcf475f85458dca3/data/sample_submission.csv",
+      "sha256": "ec431de21357caad931108491d696954cd77c53149b7ce13380ca4d00d4da2db",
+      "bytes": 22746
+    }
+  }
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.ipynb linguist-documentation=true
+results/** linguist-generated=true -whitespace

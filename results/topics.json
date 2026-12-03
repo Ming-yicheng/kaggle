@@ -1,0 +1,414 @@
+{
+  "method": "TF-IDF + NMF",
+  "n_topics": 8,
+  "topics": [
+    {
+      "topic": 0,
+      "words": [
+        "like",
+        "it's",
+        "don't",
+        "people",
+        "know",
+        "love",
+        "new",
+        "looks",
+        "feel",
+        "think",
+        "looks like",
+        "day"
+      ],
+      "word_weights": [
+        2.2264786052098313,
+        0.6626731866918619,
+        0.6339287692391522,
+        0.3891210365261209,
+        0.36503786412121403,
+        0.35433018038277186,
+        0.3325277408310129,
+        0.31941830269841504,
+        0.31549307859017417,
+        0.28578943916897853,
+        0.28538024586189387,
+        0.2659050316061017
+      ],
+      "rows": 4993,
+      "disaster_rate": 0.3416783496895654,
+      "examples": [
+        {
+          "id": 41,
+          "text": "Do you like pasta?",
+          "target": 0
+        },
+        {
+          "id": 7073,
+          "text": "CommoditiesåÊAre Crashing Like It's 2008 All Over Again http://t.co/nJD1N5TxXe via @business",
+          "target": 0
+        },
+        {
+          "id": 5343,
+          "text": "Nothing like a good fire https://t.co/ItFbBz9xYC",
+          "target": 1
+        }
+      ]
+    },
+    {
+      "topic": 1,
+      "words": [
+        "california",
+        "wildfire",
+        "homes",
+        "northern california",
+        "northern",
+        "latest",
+        "california wildfire",
+        "razed",
+        "homes razed",
+        "latest homes",
+        "razed northern",
+        "news"
+      ],
+      "word_weights": [
+        0.890004306313401,
+        0.7959857478888216,
+        0.7002627350305433,
+        0.6864834322037671,
+        0.6770689958021565,
+        0.6638258911165764,
+        0.662640398090682,
+        0.6485680101236622,
+        0.6421655629302262,
+        0.6262943990830171,
+        0.6211677829677373,
+        0.4878118716588198
+      ],
+      "rows": 563,
+      "disaster_rate": 0.7584369449378331,
+      "examples": [
+        {
+          "id": 7960,
+          "text": "The Latest: More Homes Razed by Northern California Wildfire - ABC News http://t.co/AKnBtuyaef",
+          "target": 1
+        },
+        {
+          "id": 7968,
+          "text": "The Latest: More Homes Razed by Northern California Wildfire - ABC News http://t.co/ZBZc8905Gl",
+          "target": 1
+        },
+        {
+          "id": 7969,
+          "text": "The Latest: More Homes Razed by Northern California Wildfire - ABC News http://t.co/lY8x7rqbwN",
+          "target": 1
+        }
+      ]
+    },
+    {
+      "topic": 2,
+      "words": [
+        "i'm",
+        "traumatised",
+        "screaming",
+        "i'm traumatised",
+        "going",
+        "gonna",
+        "right",
+        "crush",
+        "i'm gonna",
+        "inundated",
+        "say",
+        "i'm going"
+      ],
+      "word_weights": [
+        2.1281132301394563,
+        0.19487152332557314,
+        0.16630356596496598,
+        0.15128800802777065,
+        0.10755884605950704,
+        0.10355250469183086,
+        0.09330674524561994,
+        0.09218737597407106,
+        0.09051031488702257,
+        0.08498496603483507,
+        0.08173359294201901,
+        0.08129892760321958
+      ],
+      "rows": 473,
+      "disaster_rate": 0.17124735729386892,
+      "examples": [
+        {
+          "id": 953,
+          "text": "Yo I got bars and I'm not even a rapper",
+          "target": 0
+        },
+        {
+          "id": 5330,
+          "text": "I'm On Fire.  http://t.co/WATsmxYTVa",
+          "target": 0
+        },
+        {
+          "id": 9986,
+          "text": "@TSUNAMI_nopeach ?????? I'm weak af",
+          "target": 0
+        }
+      ]
+    },
+    {
+      "topic": 3,
+      "words": [
+        "families",
+        "mh370",
+        "legionnaires",
+        "malaysia",
+        "confirmed",
+        "wreckage",
+        "confirmed mh370",
+        "conclusively confirmed",
+        "conclusively",
+        "wreckage conclusively",
+        "mh370 malaysia",
+        "fatal"
+      ],
+      "word_weights": [
+        1.0126200006812949,
+        0.729911956414372,
+        0.6547919411195575,
+        0.5972443985193732,
+        0.5864044770866591,
+        0.5833625798378164,
+        0.519699368997514,
+        0.5076931523737357,
+        0.5076931523737357,
+        0.5076931523737357,
+        0.5073632751429933,
+        0.46233925571349915
+      ],
+      "rows": 272,
+      "disaster_rate": 0.8161764705882353,
+      "examples": [
+        {
+          "id": 10735,
+          "text": "Wreckage 'Conclusively Confirmed' as From MH370: Malaysia PM: Investigators and the families of those who were... http://t.co/SfAKQNveta",
+          "target": 1
+        },
+        {
+          "id": 10737,
+          "text": "Wreckage 'Conclusively Confirmed' as From MH370: Malaysia PM: Investigators and the families of those who were... http://t.co/gRh7zLK979",
+          "target": 1
+        },
+        {
+          "id": 10741,
+          "text": "Wreckage 'Conclusively Confirmed' as From MH370: Malaysia PM: Investigators and the families of those who were... http://t.co/cs8mYAunA4",
+          "target": 1
+        }
+      ]
+    },
+    {
+      "topic": 4,
+      "words": [
+        "burning",
+        "buildings",
+        "burning buildings",
+        "screaming",
+        "people",
+        "buildings burning",
+        "looting",
+        "i'm burning",
+        "black",
+        "manchester",
+        "lives",
+        "babies"
+      ],
+      "word_weights": [
+        1.6875786595550437,
+        1.5428684273698432,
+        1.1149284463557807,
+        0.12035318656383365,
+        0.11843759802796074,
+        0.11523354604443609,
+        0.11504678571932185,
+        0.10637380853191923,
+        0.09368150204244184,
+        0.09117277591262712,
+        0.09066903560486574,
+        0.0893929371190281
+      ],
+      "rows": 264,
+      "disaster_rate": 0.5416666666666666,
+      "examples": [
+        {
+          "id": 1727,
+          "text": "@_minimehh @cjoyner I must be overlooking the burning buildings? #BlackLivesMatter",
+          "target": 1
+        },
+        {
+          "id": 1957,
+          "text": "@_minimehh @cjoyner I must be overlooking the burning buildings? #BlackLivesMatter",
+          "target": 1
+        },
+        {
+          "id": 1721,
+          "text": "@SonofLiberty357 all illuminated by the brightly burning buildings all around the town!",
+          "target": 0
+        }
+      ]
+    },
+    {
+      "topic": 5,
+      "words": [
+        "suicide",
+        "bomb",
+        "bomber",
+        "suicide bomber",
+        "old",
+        "detonated",
+        "pkk",
+        "bomber detonated",
+        "detonated bomb",
+        "pkk suicide",
+        "army",
+        "old pkk"
+      ],
+      "word_weights": [
+        0.881371157305871,
+        0.6731514701551737,
+        0.6124834945723311,
+        0.604859482470333,
+        0.42969468568783703,
+        0.41073085245240437,
+        0.4074390993087352,
+        0.4052129547583745,
+        0.3896702913745057,
+        0.3896702913745057,
+        0.3819236627039157,
+        0.37707204457677534
+      ],
+      "rows": 523,
+      "disaster_rate": 0.751434034416826,
+      "examples": [
+        {
+          "id": 9096,
+          "text": "Pic of 16yr old PKK suicide bomber who detonated bomb in Turkey Army trench released http://t.co/1yB8SiZarG http://t.co/69iIzvyQYC",
+          "target": 1
+        },
+        {
+          "id": 9097,
+          "text": "Pic of 16yr old PKK suicide bomber who detonated bomb in Turkey Army trench released http://t.co/uWfvWMjepU http://t.co/pxONlrqUsm",
+          "target": 1
+        },
+        {
+          "id": 9100,
+          "text": "Pic of 16yr old PKK suicide bomber who detonated bomb in Turkey Army trench released http://t.co/uJNRGFAnGj http://t.co/TmIpEgQyeV",
+          "target": 1
+        }
+      ]
+    },
+    {
+      "topic": 6,
+      "words": [
+        "disaster",
+        "obama",
+        "devastated",
+        "typhoon",
+        "natural",
+        "declares",
+        "obama declares",
+        "saipan",
+        "disaster typhoon",
+        "devastated saipan",
+        "typhoon devastated",
+        "declares disaster"
+      ],
+      "word_weights": [
+        1.3739709594246228,
+        0.6211081040585053,
+        0.4465372409957189,
+        0.43958868059146383,
+        0.3978991434965701,
+        0.3806932202497139,
+        0.38062578978251244,
+        0.37370124364399526,
+        0.37370124364399526,
+        0.37370124364399526,
+        0.37370124364399526,
+        0.37370124364399526
+      ],
+      "rows": 342,
+      "disaster_rate": 0.6666666666666666,
+      "examples": [
+        {
+          "id": 3908,
+          "text": "Obama Declares Disaster for Typhoon-Devastated Saipan: Obama signs disaster declaration for Northern Marians a... http://t.co/JCszCJiHlH",
+          "target": 1
+        },
+        {
+          "id": 3913,
+          "text": "Obama Declares Disaster for Typhoon-Devastated Saipan: Obama signs disaster declaration for Northern Marians a... http://t.co/1i19CuOv7L",
+          "target": 1
+        },
+        {
+          "id": 3916,
+          "text": "Obama Declares Disaster for Typhoon-Devastated Saipan: Obama signs disaster declaration for Northern Marians a... http://t.co/U8Ykr63B1G",
+          "target": 1
+        }
+      ]
+    },
+    {
+      "topic": 7,
+      "words": [
+        "watch",
+        "sandstorm",
+        "minute",
+        "swallowed",
+        "swallowed sandstorm",
+        "airport swallowed",
+        "watch airport",
+        "sandstorm minute",
+        "airport",
+        "video",
+        "darude",
+        "darude sandstorm"
+      ],
+      "word_weights": [
+        0.7631778168177447,
+        0.7147496386133129,
+        0.6358900891936614,
+        0.6315007959592052,
+        0.6278524716272905,
+        0.6278524716272905,
+        0.6278524716272905,
+        0.6278524716272905,
+        0.6253139805171464,
+        0.06234650640493992,
+        0.034258978583157976,
+        0.034258978583157976
+      ],
+      "rows": 151,
+      "disaster_rate": 0.4370860927152318,
+      "examples": [
+        {
+          "id": 8393,
+          "text": "Watch This Airport Get Swallowed Up By A Sandstorm In Under A Minute http://t.co/mkWyvM3i8r",
+          "target": 1
+        },
+        {
+          "id": 8394,
+          "text": "Watch This Airport Get Swallowed Up By A Sandstorm In Under A Minute http://t.co/aZL4XydvzK",
+          "target": 1
+        },
+        {
+          "id": 8397,
+          "text": "Watch This Airport Get Swallowed Up By A Sandstorm In Under A Minute http://t.co/Z2Ph0ArzYI",
+          "target": 1
+        }
+      ]
+    }
+  ],
+  "unassigned_rows": 32,
+  "reconstruction_error": 85.71368831767815,
+  "iterations": 59,
+  "svd_explained_variance_ratio": [
+    0.0025585806907571654,
+    0.0038139465053897764
+  ],
+  "note": "在全部训练文本上进行描述性分析；拟合不使用 target，结果不进入监督特征或模型选择。"
+}

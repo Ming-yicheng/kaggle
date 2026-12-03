@@ -1,0 +1,14 @@
+{
+  "logistic_regression": {
+    "refit_seconds": 3.532566246999977,
+    "positive_rate": 0.4725712534477475
+  },
+  "linear_svm": {
+    "refit_seconds": 2.4283223440002075,
+    "positive_rate": 0.38859944836040455
+  },
+  "deberta": {
+    "refit_seconds": 82.37378677900006,
+    "positive_rate": 0.3950352436408213
+  }
+}
